@@ -11,6 +11,23 @@ export const projects: { title: string; data: Project[] } = {
   title: "Projects",
   data: [
     {
+      icon: "🎹",
+      title: "Music",
+      property: "Tools and learning",
+      subtitle: "Tools and theory for making music, with Ableton Live and Move",
+      url: "https://music.charliegleason.com",
+      badge: "New",
+    },
+    {
+      icon: "📬",
+      title: "Coding",
+      property: "Tools and learning",
+      subtitle:
+        "One TypeScript problem a day by email, reviewed by Claude. Deploy your own",
+      url: "https://github.com/superhighfives/coding",
+      badge: "New",
+    },
+    {
       icon: "📷",
       title: "Mark One",
       property: "macOS Camera App",
